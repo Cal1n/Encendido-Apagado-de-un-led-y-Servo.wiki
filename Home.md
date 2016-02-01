@@ -10,7 +10,7 @@
 
 ### codigo para arduino
 
-#include <Servo.h> 
+`#include <Servo.h> 
 Servo servo1;         
 
 int estado=0;
@@ -158,5 +158,5 @@ if(estado=='q'){         // envia el valor leido del puerto analogo A0
   estado=0;
  }
  delay(retardo);
- }
+ }`
  
